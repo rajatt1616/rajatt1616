@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @rajatt1616
-- ik python
+- I know the basics of python (School level)
 - learning html and css
 - 🌱 I’m currently studying in class 12th pcm
 - 😄 Pronouns: he/him
