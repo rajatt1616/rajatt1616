@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @rajatt1616
-- I know the basics of python (School level)
+- I know c++ , c and python
 - learning html and css
-- 🌱 I’m currently studying in class 12th pcm
+- trying to get good in dsa
 - 😄 Pronouns: he/him
 
 <!---
