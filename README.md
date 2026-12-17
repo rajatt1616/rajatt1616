@@ -9,16 +9,6 @@
   Currently working on <a href="https://github.com/rajatt1616/Youtube-Buddy">YouTube Buddy</a> and learning Qdrant and Django.
 </p>
 
-<br />
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajatt1616/rajatt1616/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajatt1616/rajatt1616/output/github-snake.svg" />
-    <img alt="GitHub contribution grid snake" src="https://raw.githubusercontent.com/rajatt1616/rajatt1616/output/github-snake.svg" width="100%" />
-  </picture>
-</p>
-
 ### Projects
 
 <p align="center">
