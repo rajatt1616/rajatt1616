@@ -5,16 +5,15 @@
 <h2 align="center">Hey, I'm Rajat Tyagi</h2>
 
 <p align="center">
-  I build AI tools, RAG apps, and small browser games.<br />
-  <a href="https://rajat-portfolio.streamlit.app/">Live AI Portfolio ↗</a> · <a href="https://github.com/rajatt1616?tab=repositories">All Repositories ↗</a>
+  I build AI apps and random side projects like UNO or anime card games.<br />
+  <a href="https://rajat-portfolio.streamlit.app/">Portfolio</a> · <a href="https://github.com/rajatt1616?tab=repositories">Repositories</a>
 </p>
 
 ### About
 
-- **Working on:** [YouTube Buddy](https://github.com/rajatt1616/Youtube-Buddy), a RAG app that searches 40 YouTube course lectures and jumps to the cited timestamp.
-- **Learning:** Qdrant, retrieval reranking, and Django for backend structure.
-- **Open to:** Collaborating on AI apps, RAG projects, or small browser games.
-- **Tools:** `Python` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `Streamlit` · `Django` · `Qdrant` · `Groq` · `SentenceTransformers` · `Docker` · `Git`
+Right now I'm building [YouTube Buddy](https://github.com/rajatt1616/Youtube-Buddy), a RAG app that searches 40 YouTube course lectures and opens the matching clip. Lately I've been learning Qdrant and Django, and I'm always down to build AI projects or small games with other people.
+
+Tools I use: `Python` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `Streamlit` · `Django` · `Qdrant` · `Groq` · `SentenceTransformers` · `Docker` · `Git`
 
 ### Projects
 
