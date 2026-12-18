@@ -11,9 +11,10 @@
 
 ### About
 
-Right now I'm building [YouTube Buddy](https://github.com/rajatt1616/Youtube-Buddy), a RAG app that searches 40 YouTube course lectures and opens the matching clip. Lately I've been learning Qdrant and Django, and I'm always down to build AI projects or small games with other people.
+I spend most of my time building AI tools and small games on the side. Right now I'm focused on [YouTube Buddy](https://github.com/rajatt1616/Youtube-Buddy) and picking up Qdrant and Django. Always down to team up on AI projects or game ideas.
 
-Tools I use: `Python` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `Streamlit` · `Django` · `Qdrant` · `Groq` · `SentenceTransformers` · `Docker` · `Git`
+**Languages:** `Python` · `TypeScript` · `JavaScript`<br />
+**Stack:** `Streamlit` · `Django` · `Qdrant` · `Groq` · `SentenceTransformers` · `Docker`
 
 ### Projects
 
@@ -28,10 +29,10 @@ Tools I use: `Python` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `Str
     <img src="./assets/card-tsunderai.svg" alt="TsunderAI" width="32.2%" />
   </a>
   <a href="https://github.com/rajatt1616/AI-portfolio">
-    <img src="./assets/card-ai-portfolio.svg" alt="AI-portfolio" width="32.2%" />
+    <img src="./assets/card-ai-portfolio.svg" alt="AI Portfolio" width="32.2%" />
   </a>
   <a href="https://github.com/rajatt1616/anime-showdown">
-    <img src="./assets/card-anime-showdown.svg" alt="anime-showdown" width="32.2%" />
+    <img src="./assets/card-anime-showdown.svg" alt="Anime Showdown" width="32.2%" />
   </a>
 </p>
 

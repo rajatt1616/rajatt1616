@@ -1,152 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 188" width="288" height="188">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 120" width="288" height="120">
   <style>
     .bg { fill: #161b22; stroke: #30363d; }
-    .well { fill: #0d1117; stroke: #262c36; }
-    .dot { fill: #30363d; }
     .acc { fill: #fe8455; }
     .acc-text { fill: #fe8455; }
-    .cream { fill: #feeed5; }
-    .node { fill: #161b22; stroke: #30363d; }
-    .node-hi { fill: #161b22; stroke: #fe8455; }
-    .bar-muted { fill: #30363d; }
-    .wire { stroke: #30363d; }
     .title { fill: #e6edf3; }
     .desc { fill: #8b949e; }
     .idx { fill: #8b949e; }
     .rule { stroke: #262c36; }
     .meta { fill: #8b949e; }
-    .muted-ink { fill: #8b949e; }
     @media (prefers-color-scheme: light) {
       .bg { fill: #f6f8fa; stroke: #d0d7de; }
-      .well { fill: #ffffff; stroke: #d0d7de; }
-      .dot { fill: #d0d7de; }
       .acc { fill: #c45128; }
       .acc-text { fill: #c45128; }
-      .cream { fill: #1f2328; }
-      .node { fill: #f6f8fa; stroke: #d0d7de; }
-      .node-hi { fill: #fff5f0; stroke: #c45128; }
-      .bar-muted { fill: #d0d7de; }
-      .wire { stroke: #d0d7de; }
       .title { fill: #1f2328; }
       .desc { fill: #57606a; }
       .idx { fill: #57606a; }
       .rule { stroke: #d0d7de; }
       .meta { fill: #57606a; }
-      .muted-ink { fill: #57606a; }
     }
   </style>
-  <rect class="bg" x="0.5" y="0.5" width="287" height="187" rx="4" stroke-width="1"/>
+  <rect class="bg" x="0.5" y="0.5" width="287" height="119" rx="4" stroke-width="1"/>
   <rect class="acc" x="1" y="1" width="96" height="2"/>
 
-  <!-- Inset preview well -->
-  <rect class="well" x="16" y="16" width="256" height="68" rx="3" stroke-width="1"/>
-  <g shape-rendering="crispEdges">
-    <rect class="dot" x="24" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="40" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="56" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="72" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="88" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="104" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="120" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="136" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="152" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="168" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="184" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="200" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="216" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="232" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="248" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="264" y="23" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="24" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="40" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="56" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="72" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="88" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="104" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="120" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="136" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="152" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="168" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="184" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="200" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="216" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="232" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="248" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="264" y="36" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="24" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="40" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="56" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="72" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="88" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="104" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="120" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="136" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="152" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="168" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="184" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="200" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="216" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="232" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="248" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="264" y="49" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="24" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="40" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="56" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="72" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="88" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="104" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="120" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="136" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="152" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="168" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="184" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="200" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="216" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="232" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="248" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="264" y="62" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="24" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="40" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="56" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="72" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="88" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="104" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="120" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="136" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="152" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="168" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="184" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="200" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="216" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="232" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="248" y="75" width="2" height="2" opacity="0.2"/>
-    <rect class="dot" x="264" y="75" width="2" height="2" opacity="0.2"/>
-  </g>
-  <!-- AI-portfolio mini terminal chat window -->
-  <rect class="node" x="34" y="26" width="220" height="48" rx="2" stroke-width="1"/>
-  <line class="rule" x1="34" y1="38" x2="254" y2="38" stroke-width="1"/>
-  <g shape-rendering="crispEdges">
-    <rect class="acc" x="41" y="30" width="3" height="3"/>
-    <rect class="bar-muted" x="47" y="30" width="3" height="3"/>
-    <rect class="bar-muted" x="53" y="30" width="3" height="3"/>
-  </g>
-  <text class="cream" x="42" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">&gt; ask about projects</text>
-  <rect class="acc" x="169" y="44" width="6" height="9" shape-rendering="crispEdges"/>
-  <rect class="bar-muted" x="42" y="60" width="118" height="6" rx="1" opacity="0.65"/>
-  <rect class="node-hi" x="205" y="56" width="41" height="13" rx="2" stroke-width="1"/>
-  <text class="acc-text" x="225.5" y="65.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">GROQ</text>
-
   <!-- Title & index -->
-  <text class="title" x="16" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">AI-portfolio</text>
-  <text class="idx" x="272" y="109" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">03 &#x2197;</text>
+  <text class="title" x="18" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">AI Portfolio</text>
+  <text class="idx" x="270" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">03 &#x2197;</text>
 
   <!-- Description -->
-  <text class="desc" x="16" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Interactive portfolio built</text>
-  <text class="desc" x="16" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">with Streamlit and Groq.</text>
+  <text class="desc" x="18" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Ask an AI about my projects,</text>
+  <text class="desc" x="18" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">skills, and background.</text>
 
   <!-- Footer -->
-  <line class="rule" x1="16" y1="159" x2="272" y2="159" stroke-width="1"/>
-  <rect class="acc" x="16" y="170" width="5" height="5" shape-rendering="crispEdges"/>
-  <text class="meta" x="27" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Python &#xB7; Streamlit</text>
-  <text class="acc-text" x="272" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Live app</text>
+  <line class="rule" x1="18" y1="88" x2="270" y2="88" stroke-width="1"/>
+  <rect class="acc" x="18" y="100" width="5" height="5" shape-rendering="crispEdges"/>
+  <text class="meta" x="29" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Python &#xB7; Streamlit</text>
+  <text class="acc-text" x="270" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Live app</text>
 </svg>
