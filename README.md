@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/claude-coffee.svg" alt="Claude drinking coffee" width="200" />
+  <img src="./assets/claude-coffee.svg" alt="Claude drinking coffee" width="172" />
 </p>
 
 <h2 align="center">Hey, I'm Rajat Tyagi</h2>
@@ -13,8 +13,8 @@
 
 I spend most of my time building AI tools and small games on the side. Right now I'm focused on [YouTube Buddy](https://github.com/rajatt1616/Youtube-Buddy) and picking up Qdrant and Django. Always down to team up on AI projects or game ideas.
 
-**Languages:** `Python` · `TypeScript` · `JavaScript`<br />
-**Stack:** `Streamlit` · `Django` · `Qdrant` · `Groq` · `SentenceTransformers` · `Docker`
+- **Languages:** `Python` · `TypeScript` · `JavaScript`
+- **Stack:** `Streamlit` · `Django` · `Qdrant` · `Groq` · `SentenceTransformers` · `Docker`
 
 ### Projects
 
@@ -26,13 +26,13 @@ I spend most of my time building AI tools and small games on the side. Right now
 
 <p align="center">
   <a href="https://github.com/rajatt1616/TsunderAI">
-    <img src="./assets/card-tsunderai.svg" alt="TsunderAI" width="32.2%" />
+    <img src="./assets/card-tsunderai.svg" alt="TsunderAI" width="32.7%" />
   </a>
   <a href="https://github.com/rajatt1616/AI-portfolio">
-    <img src="./assets/card-ai-portfolio.svg" alt="AI Portfolio" width="32.2%" />
+    <img src="./assets/card-ai-portfolio.svg" alt="AI Portfolio" width="32.7%" />
   </a>
   <a href="https://github.com/rajatt1616/Resume-Analyser">
-    <img src="./assets/card-resume-analyzer.svg" alt="Resume Analyzer" width="32.2%" />
+    <img src="./assets/card-resume-analyzer.svg" alt="Resume Analyzer" width="32.7%" />
   </a>
 </p>
 
