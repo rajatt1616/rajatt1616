@@ -23,16 +23,16 @@
   <rect class="acc" x="1" y="1" width="96" height="2"/>
 
   <!-- Title & index -->
-  <text class="title" x="18" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">Anime Showdown</text>
+  <text class="title" x="18" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">Resume Analyzer</text>
   <text class="idx" x="270" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">04 &#x2197;</text>
 
   <!-- Description -->
-  <text class="desc" x="18" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Head-to-head anime card</text>
-  <text class="desc" x="18" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">battles in vanilla JS.</text>
+  <text class="desc" x="18" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Batch-scans resume PDFs and</text>
+  <text class="desc" x="18" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">scores real dev &amp; DSA skills.</text>
 
   <!-- Footer -->
   <line class="rule" x1="18" y1="88" x2="270" y2="88" stroke-width="1"/>
   <rect class="acc" x="18" y="100" width="5" height="5" shape-rendering="crispEdges"/>
-  <text class="meta" x="29" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">HTML &#xB7; CSS &#xB7; JS</text>
-  <text class="acc-text" x="270" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Card game</text>
+  <text class="meta" x="29" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Python &#xB7; Groq &#xB7; pypdf</text>
+  <text class="acc-text" x="270" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">AI tool</text>
 </svg>

@@ -31,11 +31,11 @@ I spend most of my time building AI tools and small games on the side. Right now
   <a href="https://github.com/rajatt1616/AI-portfolio">
     <img src="./assets/card-ai-portfolio.svg" alt="AI Portfolio" width="32.2%" />
   </a>
-  <a href="https://github.com/rajatt1616/anime-showdown">
-    <img src="./assets/card-anime-showdown.svg" alt="Anime Showdown" width="32.2%" />
+  <a href="https://github.com/rajatt1616/Resume-Analyser">
+    <img src="./assets/card-resume-analyzer.svg" alt="Resume Analyzer" width="32.2%" />
   </a>
 </p>
 
 <p align="center">
-  <sub>More: <a href="https://github.com/rajatt1616/Resume-Analyser">Resume-Analyser</a> · <a href="https://github.com/rajatt1616/better-uno">better-uno</a> · <a href="https://github.com/rajatt1616/campus-problems">campus-problems</a></sub>
+  <sub>More: <a href="https://github.com/rajatt1616/anime-showdown">anime-showdown</a> · <a href="https://github.com/rajatt1616/better-uno">better-uno</a> · <a href="https://github.com/rajatt1616/campus-problems">campus-problems</a></sub>
 </p>
